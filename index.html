@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Party Time</title>
+
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial;color:#173c4b}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 3%;flex-wrap:wrap}
+.logo{background:#176580;color:white;padding:15px;border-radius:12px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a,.quick a{background:#176580;color:white;text-decoration:none;padding:13px;border:2px solid #102f3c;border-radius:12px}
+nav a:hover,.quick a:hover{background:#0c4058}
+
+.home{display:grid;grid-template-columns:30% 1fr;gap:5%;padding:15px 3%}
+.side{background:#176580;color:white;border:2px solid #102f3c;border-radius:45px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
+.side a{color:white}
+.banner{background:linear-gradient(#176580bb,#176580bb),url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1000") center/cover;color:white;padding:35px;border-radius:40px;min-height:280px;display:flex;flex-direction:column;justify-content:center}
+.banner button{width:120px;padding:10px;border:0;border-radius:8px;cursor:pointer}
+.quick{display:flex;justify-content:space-around;gap:10px;margin-top:20px}
+.quick a{text-align:center}
+
+section{padding:45px 7%}
+h2{text-align:center;color:#176580}
+.about,.card,.package,.contact{background:#eaf4f7;padding:22px;border-radius:15px}
+.about{text-align:center;line-height:1.8}
+.cards,.packages,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}
+.card{text-align:center}
+.card img,.gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.card h3,.package h3{color:#176580}
+.package{text-align:center}
+.package ul{text-align:left;line-height:2}
+button{background:#176580;color:white;border:0;border-radius:8px;padding:11px 18px;cursor:pointer}
+button:hover{background:#0c4058}
+
+.contact{max-width:600px;margin:auto}
+input,select,textarea{width:100%;padding:12px;margin:7px 0;border:1px solid #aaa;border-radius:7px}
+textarea{height:80px}
+.send{width:100%}
+#result{text-align:center;color:#176580}
+footer{background:#176580;color:white;text-align:center;padding:20px;margin:15px;border-radius:12px;line-height:1.7}
+
+@media(max-width:750px){
+.home{grid-template-columns:1fr}
+.side{min-height:220px}
+.cards,.packages,.gallery{grid-template-columns:1fr 1fr}
+header{gap:12px}
+}
+@media(max-width:450px){
+.cards,.packages,.gallery{grid-template-columns:1fr}
+.quick{flex-wrap:wrap}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">✦ PARTY TIME</div>
+<nav>
+<a href="#home">НҮҮР</a>
+<a href="#service">ҮЙЛЧИЛГЭЭ</a>
+<a href="#package">БАГЦ</a>
+<a href="#gallery">ГАЛЕРЕЙ</a>
+<a href="#contact">ХОЛБОО БАРИХ</a>
+</nav>
+</header>
+
+<div class="home" id="home">
+<div class="side">
+<h3>PARTY TIME<br>EVENT PLANNING<br>COMPANY</h3>
+<p>Таны баярыг бид мартагдашгүй болгоно!</p>
+<a href="#service">Үйлчилгээ үзэх →</a>
+</div>
+
+<div>
+<div class="banner">
+<h2 style="color:white">МАРТАГДАШГҮЙ БАЯРЫГ БИДЭНТЭЙ ХАМТ БҮТЭЭГЭЭРЭЙ!</h2>
+<p>Төрсөн өдөр, хурим, тэмдэглэлт баяр болон тусгай арга хэмжээг таны хүссэнээр зохион байгуулна.</p>
+<button onclick="location.href='#package'">Багц үзэх</button>
+</div>
+<div class="quick">
+<a href="#service">Арга<br>хэмжээ</a>
+<a href="#service">Асар<br>майхан</a>
+<a href="#service">Онцгой<br>баяр</a>
+<a href="#service">Үзвэр,<br>шоу</a>
+<a href="#service">Кейтеринг</a>
+</div>
+</div>
+</div>
+
+<section>
+<h2>БИДНИЙ ТУХАЙ</h2>
+<div class="about">
+Party Time нь хурим, төрсөн өдөр, шинэ жил болон төрөл бүрийн арга хэмжээ зохион байгуулдаг компани юм. Бид чимэглэл, хоол, хөгжим болон бусад үйлчилгээг санал болгодог.
+</div>
+</section>
+
+<section id="service">
+<h2>МАНАЙ ҮЙЛЧИЛГЭЭ</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500" alt="Хурим">
+<h3>Хурим</h3><p>Хуримын чимэглэл, зохион байгуулалт.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500" alt="Төрсөн өдөр">
+<h3>Төрсөн өдөр</h3><p>Сэдэвчилсэн баярын тохижилт.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500" alt="Үдэшлэг">
+<h3>Үдэшлэг</h3><p>Хөгжим, DJ болон хөтөлбөр.</p>
+</div>
+</div>
+</section>
+
+<section id="package">
+<h2>ҮЙЛЧИЛГЭЭНИЙ БАГЦ</h2>
+<div class="packages">
+<div class="package">
+<h3>BRONZE</h3>
+<ul><li>Өрөөний чимэглэл</li><li>Бөмбөлөг, баннер</li><li>DJ хөтөлбөр</li><li>Хүйтэн зууш</li></ul>
+<button onclick="choose('Bronze')">Сонгох</button>
+</div>
+<div class="package">
+<h3>SILVER</h3>
+<ul><li>Bronze багц</li><li>Урилгын загвар</li><li>Цэвэрлэгээ</li><li>Амьд хөгжим</li><li>Ундаа</li></ul>
+<button onclick="choose('Silver')">Сонгох</button>
+</div>
+<div class="package">
+<h3>GOLD</h3>
+<ul><li>Silver багц</li><li>Үйлчилгээний ажилтан</li><li>Байр, тээвэр</li><li>Амьд хамтлаг</li><li>Халуун хоол</li></ul>
+<button onclick="choose('Gold')">Сонгох</button>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>ГАЛЕРЕЙ</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500" alt="Хурим">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500" alt="Үдэшлэг">
+<img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500" alt="Төрсөн өдөр">
+</div>
+</section>
+
+<section id="contact">
+<h2>ХОЛБОО БАРИХ</h2>
+<div class="contact">
+<form id="form">
+<input id="name" placeholder="Таны нэр" required>
+<input id="phone" type="tel" placeholder="Утасны дугаар" required>
+<select id="packageSelect" required>
+<option value="">Багцаа сонгоно уу</option>
+<option>Bronze</option><option>Silver</option><option>Gold</option>
+</select>
+<textarea placeholder="Нэмэлт мэдээлэл"></textarea>
+<button class="send">ХҮСЭЛТ ИЛГЭЭХ</button>
+<p id="result"></p>
+</form>
+</div>
+</section>
+
+<footer>
+<h3>PARTY TIME</h3>
+<p>Таны баярыг бид мартагдашгүй болгоно!</p>
+<p>Утас: [Утасны дугаар] | И-мэйл: [И-мэйл хаяг]</p>
+<p>Хаяг: [Компанийн хаяг]</p>
+© 2026 PARTY TIME
+</footer>
+
+<script>
+function choose(value){
+document.getElementById("packageSelect").value=value;
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+
+document.getElementById("form").addEventListener("submit",function(e){
+e.preventDefault();
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+if(phone.length<6){alert("Утасны дугаараа зөв оруулна уу!");return;}
+document.getElementById("result").innerText="Баярлалаа "+name+"! Таны хүсэлт бүртгэгдлээ.";
+this.reset();
+});
+</script>
+
+</body>
+</html>
